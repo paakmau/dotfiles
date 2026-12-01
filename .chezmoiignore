@@ -14,3 +14,8 @@ AppData
 AppData/Roaming/nushell/vendor/autoload/starship.nu
 .local/share/nushell/vendor/autoload/starship.nu
 {{- end }}
+
+{{- if not (lookPath "carapace") }}
+AppData/Roaming/nushell/vendor/autoload/carapace.nu
+.local/share/nushell/vendor/autoload/carapace.nu
+{{- end }}

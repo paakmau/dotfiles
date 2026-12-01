@@ -34,6 +34,11 @@ if [[ $- == *i* ]]; then
   if declare -F __git_complete >/dev/null 2>&1; then
     __git_complete g __git_main
   fi
+
+  if command -v carapace >/dev/null 2>&1; then
+    source <(carapace _carapace bash)
+  fi
+
   o() {
     if command -v xdg-open >/dev/null 2>&1; then
       xdg-open "$@"
