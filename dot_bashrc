@@ -4,6 +4,7 @@
 # Environment & PATH
 export EDITOR=hx
 export VISUAL=hx
+export CPM_SOURCE_CACHE="${XDG_CACHE_HOME:-$HOME/.cache}/CPM"
 
 for _dir in "$HOME/.local/bin" "$HOME/bin"; do
   [[ -d "$_dir" && ":$PATH:" != *":$_dir:"* ]] && PATH="$PATH:$_dir"
