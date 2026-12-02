@@ -3,6 +3,7 @@ README.md
 .bashrc.local
 
 {{- if eq .chezmoi.os "windows" }}
+.config/gitui
 .config/helix
 .config/nushell
 .local/share/nushell
