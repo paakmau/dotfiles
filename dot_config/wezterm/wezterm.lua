@@ -38,6 +38,9 @@ config.quick_select_patterns = {
 config.leader = { key = "a", mods = "CTRL" }
 
 config.keys = {
+	-- 释放 Alt+Enter 给终端内应用（gitui / Nushell 等）
+	{ key = "Enter", mods = "ALT", action = act.DisableDefaultAssignment },
+
 	-- 发送原始 Ctrl+A
 	{ key = "a", mods = "LEADER|CTRL", action = act.SendKey({ key = "a", mods = "CTRL" }) },
 
